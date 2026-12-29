@@ -7,24 +7,24 @@ import ResearchCard from '../components/ResearchCard.astro';
 const recentResearch = [
   {
     eyebrow: 'VULNERABILITY RESEARCH',
-    title: 'Centreon Poller Reload Command Injection',
-    text: 'Authenticated OS command injection in Centreon poller configuration, resulting in arbitrary command execution when the poller configuration is reloaded.',
-    meta: 'CVE-2025-5946 · COMMAND INJECTION · RCE',
-    href: '/research/cve-2025-5946/'
+    title: 'NMIS9 fping Node Host Command Injection',
+    text: 'An Engineer-editable node host reaches the availability daemon’s fping command and executes as root on the tested appliance.',
+    meta: 'CVE-2026-56108 · NMIS9 · COMMAND INJECTION',
+    href: '/research/cve-2026-56108/'
   },
   {
-    eyebrow: 'EXPLOIT DEVELOPMENT',
-    title: 'GL.iNet Unauthenticated Remote Code Execution',
-    text: 'Technical validation of an unauthenticated remote code execution path affecting multiple GL.iNet network devices, with Metasploit exploitation.',
-    meta: 'CVE-2023-50445 · IOT · METASPLOIT',
-    href: '/research/cve-2023-50445/'
+    eyebrow: 'VULNERABILITY RESEARCH',
+    title: 'NMIS9 netsend Escalation Command Injection',
+    text: 'An escalation target is interpolated into a root-run shell command when a netsend notification fires.',
+    meta: 'CVE-2026-56110 · NMIS9 · RCE',
+    href: '/research/cve-2026-56110/'
   },
   {
-    eyebrow: 'TECHNICAL ANALYSIS',
-    title: 'Apache Spark Shell Command Injection',
-    text: 'Analysis and exploitation of the Apache Spark ACL code path that allowed attacker-controlled input to reach a Unix shell command.',
-    meta: 'CVE-2022-33891 · COMMAND INJECTION · METASPLOIT',
-    href: '/research/cve-2022-33891/'
+    eyebrow: 'VULNERABILITY RESEARCH',
+    title: 'NMIS9 SMS Notification Command Injection',
+    text: 'A controlled mobile contact value reaches a shell command during an SMS escalation on the tested appliance.',
+    meta: 'CVE-2026-54392 · NMIS9 · RCE',
+    href: '/research/cve-2026-54392/'
   }
 ];
 
@@ -86,19 +86,19 @@ const researchAreas = [
         </div>
 
         <article class="featured-research">
-          <div class="featured-meta"><span class="badge">ORIGINAL RESEARCH</span><span>CVE-2026-26978</span></div>
+          <div class="featured-meta"><span class="badge">ORIGINAL RESEARCH</span><span>CVE-2026-58117</span></div>
           <div class="featured-content">
             <div>
-              <h3>FreePBX Backup & Restore — PHP Object Injection to RCE</h3>
-              <p>An authenticated remote code execution vulnerability in the FreePBX Backup & Restore module caused by unsafe deserialization of attacker-controlled manifest data during backup restoration.</p>
+              <h3>NMIS9 Port Service Checks — Root Command Injection</h3>
+              <p>An Engineer-controlled node host reaches a root-run nmap service check through a shell command on the tested NMIS9 appliance.</p>
             </div>
             <div class="featured-side">
               <dl>
-                <div><dt>Class</dt><dd>Unsafe Deserialization</dd></div>
-                <div><dt>Impact</dt><dd>Remote Code Execution</dd></div>
-                <div><dt>Access</dt><dd>Authenticated</dd></div>
+                <div><dt>Class</dt><dd>Command Injection</dd></div>
+                <div><dt>Impact</dt><dd>Root-Level Execution</dd></div>
+                <div><dt>Access</dt><dd>Authenticated Engineer</dd></div>
               </dl>
-              <a href="/research/cve-2026-26978/" class="feature-link">Read research →</a>
+              <a href="/research/cve-2026-58117/" class="feature-link">Read research →</a>
             </div>
           </div>
         </article>
