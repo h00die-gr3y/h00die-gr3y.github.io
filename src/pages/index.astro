@@ -14,24 +14,24 @@ const knowledgeBaseCount = (await getCollection('knowledgeBase')).filter((entry)
 const recentResearch = [
   {
     eyebrow: 'VULNERABILITY RESEARCH',
-    title: 'NMIS9 fping Node Host Command Injection',
-    text: 'An Engineer-editable node host reaches the availability daemon’s fping command and executes as root on the tested appliance.',
-    meta: 'CVE-2026-56108 · NMIS9 · COMMAND INJECTION',
-    href: '/research/cve-2026-56108/'
+    title: 'Pandora ITSM AJAX Authentication Bypass',
+    text: 'Request-controlled login exceptions leave protected AJAX functions reachable without a session.',
+    meta: 'CVE-2026-107109 · PANDORA ITSM · AUTHENTICATION',
+    href: '/research/cve-2026-107109/'
   },
   {
     eyebrow: 'VULNERABILITY RESEARCH',
-    title: 'NMIS9 netsend Escalation Command Injection',
-    text: 'An escalation target is interpolated into a root-run shell command when a netsend notification fires.',
-    meta: 'CVE-2026-56110 · NMIS9 · RCE',
-    href: '/research/cve-2026-56110/'
+    title: 'Pandora ITSM Inventory SQL Injection',
+    text: 'A request-supplied table name reaches SQL and exposes readable database tables through the AJAX dispatcher bypass.',
+    meta: 'CVE-2026-75790 · PANDORA ITSM · SQL INJECTION',
+    href: '/research/cve-2026-75790/'
   },
   {
     eyebrow: 'VULNERABILITY RESEARCH',
-    title: 'NMIS9 SMS Notification Command Injection',
-    text: 'A controlled mobile contact value reaches a shell command during an SMS escalation on the tested appliance.',
-    meta: 'CVE-2026-54392 · NMIS9 · RCE',
-    href: '/research/cve-2026-54392/'
+    title: 'Pandora ITSM Chat API Authentication Bypass',
+    text: 'The bundled chat service ships a default shared secret and leaves most routes without an authentication check.',
+    meta: 'CVE-2026-75788 · PANDORA ITSM · CHAT API',
+    href: '/research/cve-2026-75788/'
   }
 ];
 
@@ -94,19 +94,19 @@ const researchAreas = [
         </div>
 
         <article class="featured-research">
-          <div class="featured-meta"><span class="badge">ORIGINAL RESEARCH</span><span>CVE-2026-58117</span></div>
+          <div class="featured-meta"><span class="badge">ORIGINAL RESEARCH</span><span>CVE-2026-75789</span></div>
           <div class="featured-content">
             <div>
-              <h3>NMIS9 Port Service Checks — Root Command Injection</h3>
-              <p>An Engineer-controlled node host reaches a root-run nmap service check through a shell command on the tested NMIS9 appliance.</p>
+              <h3>Pandora ITSM File Uploader — Unauthenticated File Write to RCE</h3>
+              <p>An AJAX login bypass and an attacker-controlled upload destination allowed code execution on the tested Apache and PHP-FPM deployment.</p>
             </div>
             <div class="featured-side">
               <dl>
-                <div><dt>Class</dt><dd>Command Injection</dd></div>
-                <div><dt>Impact</dt><dd>Root-Level Execution</dd></div>
-                <div><dt>Access</dt><dd>Authenticated Engineer</dd></div>
+                <div><dt>Class</dt><dd>Arbitrary File Write</dd></div>
+                <div><dt>Impact</dt><dd>RCE on Tested Deployment</dd></div>
+                <div><dt>Access</dt><dd>Unauthenticated</dd></div>
               </dl>
-              <a href="/research/cve-2026-58117/" class="feature-link">Read research →</a>
+              <a href="/research/cve-2026-75789/" class="feature-link">Read research →</a>
             </div>
           </div>
         </article>
