@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>h00die-gr3y — Research Feed</title>
+    <link>https://h00die-gr3y.github.io/</link>
+    <description>Independent security research, vulnerability analysis, exploit development and technical articles by h00die-gr3y.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://h00die-gr3y.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CVE-2026-107109 — Pandora ITSM AJAX Authentication Bypass</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-107109/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-107109/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Request-controlled authentication exceptions in ajax.php skip the login check while the dispatcher still includes a selected application module, exposing protected AJAX functions without a session.</description>
+    </item>
+    <item>
+      <title>CVE-2026-107110 — Pandora ITSM External Download SSRF</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-107110/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-107110/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>The authenticated external file download endpoint fetches a user-supplied URL with redirects enabled and returns the fetched bytes, allowing access to internal resources reachable by the server.</description>
+    </item>
+    <item>
+      <title>CVE-2026-107111 — Pandora ITSM Chat Mass Assignment and IDOR</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-107111/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-107111/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Missing object-level authorization and unrestricted Sequelize update fields in the chat API allow unauthenticated reading, modification and deletion of rooms and messages.</description>
+    </item>
+    <item>
+      <title>CVE-2026-107118 — Pandora ITSM Unsalted MD5 Password Storage</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-107118/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-107118/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Pandora ITSM stores local user passwords as unsalted MD5, making obtained hashes susceptible to fast offline password recovery and reuse across accounts.</description>
+    </item>
+    <item>
+      <title>CVE-2026-75787 — Pandora ITSM Incident Workflow Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-75787/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-75787/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Incident-controlled macros are substituted into an Execute Command workflow action without shell escaping, allowing an incident-creating user to run commands as the web service account when that action is configured.</description>
+    </item>
+    <item>
+      <title>CVE-2026-75788 — Pandora ITSM Chat API Authentication Bypass</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-75788/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-75788/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>The bundled chat server accepts a source-default shared secret on one route while leaving most channel, room and message operations without authentication.</description>
+    </item>
+    <item>
+      <title>CVE-2026-75789 — Pandora ITSM Unauthenticated File Write to RCE</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-75789/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-75789/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>An AJAX authentication bypass and attacker-controlled upload destination allow arbitrary file writes; a PHP-executable upload led to code execution on the tested Apache and PHP-FPM deployment.</description>
+    </item>
+    <item>
+      <title>CVE-2026-75790 — Pandora ITSM Inventory SQL Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-75790/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-75790/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>The external inventory AJAX controller concatenates a request-supplied table identifier into SQL; combined with the dispatcher authentication bypass, it disclosed arbitrary readable tables without a session.</description>
+    </item>
+    <item>
+      <title>CVE-2026-54392 — NMIS9 SMS Notification Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-54392/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-54392/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated command injection through the SMS contact field in NMIS9 escalation notifications, resulting in root-level command execution on the tested appliance.</description>
+    </item>
+    <item>
+      <title>CVE-2026-56108 — NMIS9 fping Node Host Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-56108/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-56108/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>An Engineer-controlled node host value reaches an fping shell command in NMIS9 availability monitoring and executes as root on the tested appliance.</description>
+    </item>
+    <item>
+      <title>CVE-2026-56110 — NMIS9 netsend Escalation Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-56110/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-56110/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated command injection in the netsend escalation target in NMIS9, leading to root-level execution on the tested Linux appliance.</description>
+    </item>
+    <item>
+      <title>CVE-2026-58117 — NMIS9 Port Service Check Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-58117/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-58117/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>An Engineer-controlled node host value reaches an nmap shell command during NMIS9 port service monitoring and executes as root on the tested appliance.</description>
+    </item>
+    <item>
+      <title>CVE-2026-53804 — OTRS PGP Configuration Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-53804/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-53804/</guid>
+      <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in OTRS Community Edition, Znuny and OTOBO through PGP executable and option settings that are interpolated into a Perl backtick command.</description>
+    </item>
+    <item>
+      <title>From Vulnerability Analysis to Exploit Development</title>
+      <link>https://h00die-gr3y.github.io/articles/from-vulnerability-analysis-to-exploit-development/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/articles/from-vulnerability-analysis-to-exploit-development/</guid>
+      <pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Article</category>
+      <description>A practical workflow for moving from a reproducible vulnerability to reliable exploit code, using examples from the h00die-gr3y research archive.</description>
+    </item>
+    <item>
+      <title>CVE-2025-5965 — Centreon Backup Configuration Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2025-5965/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2025-5965/</guid>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in Centreon backup configuration. Unsafely interpolated temporary-directory and SCP parameters are executed by the privileged backup job and can lead to root command execution.</description>
+    </item>
+    <item>
+      <title>CVE-2026-41679 — Paperclip Unauthenticated Remote Code Execution</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-41679/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-41679/</guid>
+      <pubDate>Sun, 07 Jun 2026 00:00:00 GMT</pubDate>
+      <category>Technical Analysis</category>
+      <description>Paperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Prior to version 2026.416.0, an unauthenticated attacker can achieve full remote code execution on any network-accessible Paperclip instance running in authenticated mode with default configuration.</description>
+    </item>
+    <item>
+      <title>CVE-2026-26978 — FreePBX Backup &amp; Restore PHP Object Injection to RCE</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-26978/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-26978/</guid>
+      <pubDate>Sun, 24 May 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated PHP object injection in the FreePBX Backup &amp; Restore module. Attacker-controlled manifest data reaches unserialize() during restore and can be weaponized for remote code execution.</description>
+    </item>
+    <item>
+      <title>CVE-2026-28287 — FreePBX Recordings Module Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-28287/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-28287/</guid>
+      <pubDate>Sat, 14 Mar 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in FreePBX System Recordings through crafted filename values processed by AJAX media-conversion workflows.</description>
+    </item>
+    <item>
+      <title>CVE-2026-28209 — FreePBX ElevenLabs TTS Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2026-28209/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2026-28209/</guid>
+      <pubDate>Fri, 13 Mar 2026 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in the FreePBX System Recordings ElevenLabs TTS driver, where attacker-controlled file_name input is interpolated into an ffmpeg command executed by exec().</description>
+    </item>
+    <item>
+      <title>CVE-2025-5946 — Centreon Poller Reload Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2025-5946/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2025-5946/</guid>
+      <pubDate>Sun, 02 Nov 2025 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in Centreon Infra Monitoring through the broker reload command, allowing a high-privileged web user to execute commands when the broker reload path is triggered.</description>
+    </item>
+    <item>
+      <title>CVE-2025-4678 — Pandora ITSM Chromium Path Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2025-4678/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2025-4678/</guid>
+      <pubDate>Tue, 12 Aug 2025 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in Pandora ITSM through the chromium_path configuration value, triggered when report or chart content is exported to PDF.</description>
+    </item>
+    <item>
+      <title>CVE-2024-12971 — Pandora FMS Chromium/PhantomJS Path Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2024-12971/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2024-12971/</guid>
+      <pubDate>Tue, 18 Mar 2025 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in Pandora FMS through the Chromium or PhantomJS path configuration, allowing an administrator to execute arbitrary commands on the server.</description>
+    </item>
+    <item>
+      <title>CVE-2024-12992 — Pandora FMS QuickShell Port Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2024-12992/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2024-12992/</guid>
+      <pubDate>Tue, 18 Mar 2025 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in the Pandora FMS goTTY QuickShell configuration, where the attacker-controlled port value reaches shell_exec() without shell-safe handling.</description>
+    </item>
+    <item>
+      <title>CVE-2025-4653 — Pandora ITSM Backup Name Command Injection</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2025-4653/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2025-4653/</guid>
+      <pubDate>Wed, 18 Jun 2025 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authenticated OS command injection in Pandora ITSM through the backup name field, allowing an administrator to execute arbitrary commands when a backup is created.</description>
+    </item>
+    <item>
+      <title>CVE-2025-24016 — Wazuh Unsafe Deserialization Remote Code Execution</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2025-24016/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2025-24016/</guid>
+      <pubDate>Wed, 16 Jul 2025 00:00:00 GMT</pubDate>
+      <category>Technical Analysis</category>
+      <description>Wazuh is a free and open source platform used for threat prevention, detection, and response. Starting in version 4.4.0 and prior to version 4.9.1, an unsafe deserialization vulnerability allows for remote code execution on Wazuh servers.</description>
+    </item>
+    <item>
+      <title>CVE-2025-30406 — CentreStack/Triofox ViewState Deserialization RCE</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2025-30406/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2025-30406/</guid>
+      <pubDate>Fri, 02 May 2025 00:00:00 GMT</pubDate>
+      <category>Technical Analysis</category>
+      <description>Gladinet CentreStack through 16.1.10296.56315 (fixed in 16.4.10315.56368) has a deserialization vulnerability due to the CentreStack portal&apos;s hardcoded machineKey use, as exploited in the wild in March 2025.</description>
+    </item>
+    <item>
+      <title>CVE-2025-32433 — Erlang/OTP SSH Unauthenticated Remote Code Execution</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2025-32433/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2025-32433/</guid>
+      <pubDate>Fri, 18 Apr 2025 00:00:00 GMT</pubDate>
+      <category>Technical Analysis</category>
+      <description>Erlang/OTP is a set of libraries for the Erlang programming language. Prior to versions OTP-27.3.3, OTP-26.2.5.11, and OTP-25.3.2.20, a SSH server may allow an attacker to perform unauthenticated remote code execution (RCE).</description>
+    </item>
+    <item>
+      <title>CVE-2024-48457 — Netis Routers Unauthenticated Password Reset</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2024-48457/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2024-48457/</guid>
+      <pubDate>Tue, 07 Jan 2025 00:00:00 GMT</pubDate>
+      <category>Original Research</category>
+      <description>Authentication bypass in the Netis first-time setup workflow allows an unauthenticated attacker to reset both the router administrator password and Wi-Fi password.</description>
+    </item>
+    <item>
+      <title>CVE-2024-55555 — Invoice Ninja APP_KEY Deserialization RCE</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2024-55555/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2024-55555/</guid>
+      <pubDate>Fri, 07 Mar 2025 00:00:00 GMT</pubDate>
+      <category>Technical Analysis</category>
+      <description>Invoice Ninja before 5.10.43 allows remote code execution from a pre-authenticated route when an attacker knows the APPKEY. This is exacerbated by .env files, available from the product&apos;s repository, that have default APPKEY values.</description>
+    </item>
+    <item>
+      <title>CVE-2024-55556 — Crater Invoice Laravel Session Deserialization RCE</title>
+      <link>https://h00die-gr3y.github.io/research/cve-2024-55556/</link>
+      <guid isPermaLink="true">https://h00die-gr3y.github.io/research/cve-2024-55556/</guid>
+      <pubDate>Wed, 05 Mar 2025 00:00:00 GMT</pubDate>
+      <category>Technical Analysis</category>
+      <description>A vulnerability in Crater Invoice allows an unauthenticated attacker with knowledge of the APPKEY to achieve remote command execution on the server by manipulating the laravelsession cookie, exploiting arbitrary deserialization through the encrypted session data.</description>
+    </item>
+  </channel>
+</rss>
