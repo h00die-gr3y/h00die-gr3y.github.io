@@ -1,8 +1,15 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ResearchCard from '../components/ResearchCard.astro';
+
+const researchEntries = await getCollection('research');
+const cveCount = researchEntries.filter((entry) => entry.data.cve).length;
+const exploitCount = researchEntries.filter((entry) => entry.data.exploitDevelopment).length;
+const articleCount = (await getCollection('articles')).filter((entry) => entry.data.status === 'published').length;
+const knowledgeBaseCount = (await getCollection('knowledgeBase')).filter((entry) => entry.data.status === 'published').length;
 
 const recentResearch = [
   {
@@ -72,9 +79,10 @@ const researchAreas = [
 
     <section class="stats-section">
       <div class="container stats-grid">
-        <div class="stat"><strong>62</strong><span>CVEs in archive</span></div>
-        <div class="stat"><strong>63</strong><span>AttackerKB entries</span></div>
-        <div class="stat"><strong>2022—2026</strong><span>AttackerKB archive</span></div>
+        <a class="stat" href="/cves/"><strong>{cveCount}</strong><span>CVEs</span></a>
+        <a class="stat" href="/exploits/"><strong>{exploitCount}</strong><span>Exploits</span></a>
+        <a class="stat" href="/articles/"><strong>{articleCount}</strong><span>Articles</span></a>
+        <a class="stat" href="/knowledge-base/"><strong>{knowledgeBaseCount}</strong><span>Knowledge Base</span></a>
       </div>
     </section>
 
